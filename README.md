@@ -225,4 +225,4 @@ validation, baseline deltas, HTML escaping, CLI exit codes and the optional qual
 
 ## License
 
-MIT © 2026 Bob1253-hub. See [LICENSE](LICENSE).
+MIT © 2026 Bob1253. See [LICENSE](LICENSE).

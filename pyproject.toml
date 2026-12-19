@@ -9,7 +9,7 @@ description = "Dependency-free regression checks and HTML reports for LLM respon
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Li Leo" }]
+authors = [{ name = "Bob1253" }]
 dependencies = []
 
 [project.scripts]
