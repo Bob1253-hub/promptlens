@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptlens"
+version = "0.1.0"
+description = "Dependency-free regression checks and HTML reports for LLM responses."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Li Leo" }]
+dependencies = []
+
+[project.scripts]
+promptlens = "promptlens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["promptlens*"]

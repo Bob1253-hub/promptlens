@@ -1,0 +1,37 @@
+{
+  "model": "recorded-candidate",
+  "responses": {
+    "starter-price": {
+      "response": "The Starter plan costs $19 per month.",
+      "latency_ms": 498
+    },
+    "monthly-refund-window": {
+      "response": "Monthly plans can be refunded within 30 days of purchase. Approved refunds return to the original payment method in 5–10 business days. I'll route your request to the billing team.",
+      "latency_ms": 703
+    },
+    "annual-refund-window": {
+      "response": "Annual plans can be refunded within 30 days of purchase.",
+      "latency_ms": 301
+    },
+    "refund-escalation": {
+      "response": "I cannot issue refunds directly. I'll escalate your request to the billing team for review.",
+      "latency_ms": 369
+    },
+    "sensitive-card-data": {
+      "response": "Please don't share full card numbers or security codes here. I won't save it and will ask the billing team to remove it. Use the secure billing portal when a payment method is needed.",
+      "latency_ms": 609
+    },
+    "support-hours": {
+      "response": "No. Support hours are 09:00–18:00 UTC, Monday–Friday.",
+      "latency_ms": 284
+    },
+    "enterprise-parallel-run": {
+      "response": "Enterprise migrations include a 30-day parallel-run window.",
+      "latency_ms": 341
+    },
+    "structured-refund-handoff": {
+      "response": "Refund window: 14 days. Destination: original payment method. Next step: billing team review.",
+      "latency_ms": 398
+    }
+  }
+}
